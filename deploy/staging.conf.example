@@ -1,0 +1,24 @@
+# Nginx http context. Set actual Odoo.sh host, dedicated staging secret and DNS.
+limit_req_zone $binary_remote_addr zone=booking11:10m rate=5r/m;
+# Include the two locations inside the existing HTTPS test server instead of
+# installing this whole file. Never serve this directory from the document root.
+server {
+    listen 443 ssl;
+    server_name test.alareebict.com;
+    # Keep existing TLS, public/ document root and site settings.
+    location = /api/alareeb/v11/slots {
+        limit_except GET { deny all; }
+        include /etc/nginx/alareeb11-private.inc;
+        proxy_pass https://REPLACE-STAGING-HOST.odoo.com/alareeb11/slots;
+    }
+    location = /api/alareeb/v11/request {
+        limit_except POST { deny all; }
+        if ($http_origin != "https://test.alareebict.com") { return 403; }
+        if ($http_x_booking_client != "11") { return 403; }
+        limit_req zone=booking11 burst=4 nodelay;
+        limit_req_status 429;
+        client_max_body_size 16k;
+        include /etc/nginx/alareeb11-private.inc;
+        proxy_pass https://REPLACE-STAGING-HOST.odoo.com/alareeb11/request;
+    }
+}

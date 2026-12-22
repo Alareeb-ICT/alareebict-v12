@@ -1,25 +1,22 @@
-# V8 handoff validation — 2026-12-08
+# Release checks
+The package is a V12 staging review candidate. Local validation covers logic, interactive DOM behavior and archive integrity. No production deployment or live Odoo sign-off is included.
 
-## Packaging checks completed
+From the extracted root run:
+    python3 -B tests/policy_test.py
+    node tests/frontend.cjs
+    node tests/transport.cjs
+    sha256sum -c CHECKSUMS.sha256
 
-- Source: delivered V8 HTML, SHA-256 `ac6e7fb000540a4af4557d1a589cafaa8ade9506cbd0a2e69dac9fc12a9ca173`.
-- Application logic unchanged after separating scripts.
-- Reviewed bilingual data unchanged after substituting local image references.
-- All 30 unique images extracted byte for byte; image hashes recorded in ASSET_MANIFEST.json.
-- Styles match V8 exactly after reversing local background-image references.
-- JavaScript syntax checks passed for both data.js and app.js.
-- Route inventory contains 42 localized routes.
-- Staging HTML contains the intended noindex, nofollow directive.
+Python tests compile addon code, parse XML, and check Riyadh scheduling, service copy, email escaping, Teams URL rules, ICS, phone validation, reminder eligibility and slot overlap. Node tests use a DOM stub and a mocked HTTP transport. They cover bilingual routes and service mapping, phone formats, the visible prefix in generated markup, provisional completion, network error and conflict handling. The production transport mock also verifies a network alert can be retranslated after changing language. Additional local checks ran against the actual standalone V12 HTML using a headless Chromium-based Qt WebEngine DOM (39 interaction checks and 65 route/link checks, all passed; 54 localized routes, 1,487 rendered links, 190 booking links, zero old website or old appointment links). Browser DOM checks are not visual layout inspection; staging desktop/mobile visual checks remain required. No live Odoo, SMTP, calendar, Teams execution or actual inbox delivery is asserted.
 
-## Focused browser review completed
+## Required on staging before approval
+Mohamed must review ODOO_REVIEW_EN.md and approve the Odoo compatibility and staging configuration first. The technical team should then deploy to the internal test URL, and jointly verify the complete customer journey.
 
-- Separated assets loaded in the managed browser preview.
-- Arabic homepage, company logo and hero image rendered with the original styling.
-- English switching and navigation to Contact worked.
-- Contact rendered the three expected social destinations with one icon and no duplicate X text per link.
-- Selecting Software Development displayed the corresponding service recommendation.
-- No horizontal overflow observed in the reviewed desktop viewport.
-
-The original V8 responsive stylesheet is preserved. This handoff review was focused on risks introduced by separating files; it was not a new exhaustive test of every route and device. The development team should complete its review on the actual staging environment and intended devices before production approval.
-
-Company DNS, staging access controls, official hosting and production migration have not been configured by this handoff. No booking or contact submission was sent during verification.
+- Run both paths against the same V8 baseline and compare checksums. Keep user edits separate.
+- Install on a disposable Odoo.sh staging copy. Inspect booking.xml, calendar.event fields and resource line schema. Verify type followers, internal organizer permissions and event privacy. Confirm that one linked resource line is created and no duplicate CRM, messages or meeting links are generated.
+- On desktop and mobile (360, 390, 768 and 1440 px), inspect both languages, RTL, English fallback, date controls, the floating CTA, full service names, large text and keyboard navigation. Test deep links and toggling language mid-form. Check all contact links use info@alareebict.com, the About CTA navigates internally to experiences, and no old website or /appointment/4 link is used. Try both 05 and 5, pasted +966, Arabic digits, and an international prefix.
+- Check the 24-hour boundary to the second, Thursday/Friday rollover and month boundary. A 13:00 hold blocks 12:00–14:00 starts, leaving 11:00 and 15:00. A 15:00 session ends at 16:00. Confirm external same-type calendar blocks are respected.
+- Concurrently request the same and adjacent hours from separate browsers. Expect one session, one opportunity and one receipt. Verify a retry with the same UUID. Confirm a conflict rolls back the entire transaction and returns no customer details.
+- Verify newly followed internal staff receive an Odoo notification. Non-managers must not approve. Check blank/invalid links are rejected. Confirm in both languages and inspect the Teams URL, the ICS time and organizer in Outlook. Check the actual customer sender and that neither Odoo Discuss nor duplicate notifications are sent.
+- Test before and after 09:00 Riyadh in a controlled test environment. Re-run the scheduled action, check one reminder only. Cancel and reschedule, check old reminder suppression, ICS cancellation, availability and new confirmation. Verify outgoing mail retention and retry policy.
+- Verify proxy routing, private secret storage, rate limits, hosting-specific database routing, staging email isolation and a rollback rehearsal. Review consent, privacy notice and retention settings with the site owner before production.

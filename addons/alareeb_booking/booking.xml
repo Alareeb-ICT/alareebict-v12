@@ -1,0 +1,82 @@
+<odoo>
+  <record id="group_manage" model="res.groups">
+    <field name="name">AlareebICT / Manage discovery sessions</field>
+    <field name="implied_ids" eval="[(4,ref('base.group_user'))]"/>
+  </record>
+  <record id="access_session" model="ir.model.access">
+    <field name="name">Session manager read</field>
+    <field name="model_id" ref="model_alareeb_session"/>
+    <field name="group_id" ref="group_manage"/>
+    <field name="perm_read" eval="True"/>
+    <field name="perm_write" eval="False"/>
+    <field name="perm_create" eval="False"/>
+    <field name="perm_unlink" eval="False"/>
+  </record>
+  <record id="access_manage" model="ir.model.access">
+    <field name="name">Session management wizard</field>
+    <field name="model_id" ref="model_alareeb_manage"/>
+    <field name="group_id" ref="group_manage"/>
+    <field name="perm_read" eval="True"/><field name="perm_write" eval="True"/>
+    <field name="perm_create" eval="True"/><field name="perm_unlink" eval="True"/>
+  </record>
+  <record id="manage_form" model="ir.ui.view">
+    <field name="name">alareeb.manage.form</field><field name="model">alareeb.manage</field>
+    <field name="arch" type="xml">
+      <form><group>
+        <field name="session_id" readonly="1" force_save="1"/>
+        <field name="operation"/>
+        <field name="link" invisible="operation != 'confirm'" required="operation == 'confirm'" placeholder="https://teams.microsoft.com/…"/>
+        <field name="new_start" invisible="operation != 'move'" required="operation == 'move'"/>
+      </group><footer>
+        <button type="object" name="apply" string="Apply" class="btn-primary" confirm="Apply this change and queue any customer emails?"/>
+        <button special="cancel" string="Close"/>
+      </footer></form>
+    </field>
+  </record>
+  <record id="manage_action" model="ir.actions.act_window">
+    <field name="name">Manage session</field><field name="res_model">alareeb.manage</field>
+    <field name="view_mode">form</field><field name="target">new</field>
+  </record>
+  <record id="session_form" model="ir.ui.view">
+    <field name="name">alareeb.session.form</field><field name="model">alareeb.session</field>
+    <field name="arch" type="xml">
+      <form create="0" edit="0" delete="0">
+        <header>
+          <button name="%(manage_action)d" type="action" string="Manage session" class="oe_highlight" context="{'default_session_id':id}" invisible="state not in ['pending','confirmed']"/>
+          <field name="state" widget="statusbar"/>
+        </header>
+        <sheet><group>
+          <group string="Customer"><field name="full"/><field name="email"/><field name="phone"/>
+            <field name="company"/><field name="role"/><field name="lang"/></group>
+          <group string="Discovery session"><field name="start"/><field name="service"/><field name="teams_link" widget="url"/>
+            <field name="confirmed"/><field name="reminded"/><field name="lead_id"/><field name="event_id"/></group>
+        </group><field name="notes"/></sheet>
+        <div class="oe_chatter"><field name="message_follower_ids"/><field name="message_ids"/></div>
+      </form>
+    </field>
+  </record>
+  <record id="session_tree" model="ir.ui.view">
+    <field name="name">alareeb.session.tree</field><field name="model">alareeb.session</field>
+    <field name="arch" type="xml">
+      <tree create="0" delete="0" decoration-warning="state=='pending'" decoration-success="state=='confirmed'">
+        <field name="start"/><field name="full"/><field name="company"/><field name="service"/>
+        <field name="state" widget="badge"/><field name="reminded"/>
+      </tree>
+    </field>
+  </record>
+  <record id="sessions" model="ir.actions.act_window">
+    <field name="name">Advisory Discovery Sessions</field><field name="res_model">alareeb.session</field>
+    <field name="view_mode">tree,form</field>
+  </record>
+  <menuitem id="menu_sessions" name="Discovery Sessions" action="sessions" groups="group_manage"/>
+  <data noupdate="1">
+    <record id="remind" model="ir.cron">
+      <field name="name">AlareebICT | 09:00 Riyadh reminders</field>
+      <field name="model_id" ref="model_alareeb_session"/><field name="state">code</field>
+      <field name="code">model._reminders()</field><field name="interval_number">5</field>
+      <field name="nextcall" eval="DateTime.now().strftime('%Y-%m-%d 06:00:00')"/>
+      <field name="interval_type">minutes</field><field name="numbercall">-1</field>
+      <field name="active" eval="True"/>
+    </record>
+  </data>
+</odoo>

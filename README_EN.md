@@ -1,86 +1,39 @@
-# AlareebICT — V8 developer handoff
+# AlareebICT V12 • Staging handoff
+For Mohamed El-Turki, Rifat Rahman and Abdulmajeed Alshammari | Review candidate | Arabic and English
 
-## Delivery objective
+Use one path. Start with this full tree, or reconstruct this tree from V8 using the update package. Deploy only public/ to the test hostname. Install addons/alareeb_booking on the Odoo.sh 17 Enterprise staging branch. Keep tests, docs, nginx configuration and Python outside the web root. The standalone reviewer HTML uses a simulated calendar and must never replace public/index.html. No production publication is part of this handoff.
 
-Deploy this V8 interface to a separate staging URL, let the project owner review it, implement feedback, then prepare and release to the official website only after approval. This is the same V8 design and content, organized into editable files. No production domain, DNS or company hosting has been changed by this delivery.
+## Start here
+Mohamed should first complete the compatibility review in ODOO_REVIEW_EN.md, then coordinate the staging installation and gateway with the website team. V12 preserves the existing v11 API contract (including the X-Booking-Client header and upstream /alareeb11 paths). These are protocol identifiers, not the site release label.
 
-`preview.alareebict.com` is a suggested staging hostname, not a provisioned address. The development team chooses and configures the actual environment.
+V12 carries the internally reviewed V11.3 design and copy, bilingual form validation and alerts, functioning country picker and close controls, and internal site navigation with info@alareebict.com in contact details.
 
-## Run and deploy for review
+## Integration boundary
+The customer remains on the site. Browser → same-origin HTTPS gateway → Odoo.sh. A dedicated discovery session record owns pending requests, holds, CRM references and state transitions. The Odoo appointment type supplies followers and team calendar conflicts. A confirmed session creates a linked calendar.event for that type. The native public appointment wizard is intentionally bypassed. Pending requests appear under Discovery Sessions, not as native calendar events. Disable direct public booking for this dedicated type to avoid a second writer. Other calendars, staff leave and holidays are not automatically imported. Block unavailable times on the same dedicated type. This design assumes one company and one team. No Microsoft Graph or automatic Teams link creation.
 
-The deployable document root is `public/`. It contains plain HTML, CSS, classic JavaScript and local images. There is no package installation, build command, backend, database or external JavaScript runtime dependency.
+## Installation order
+1. Use isolated staging copies of the website and database. Back up both first. Odoo must have appointment, crm and mail installed. Put the addon directory on the Odoo.sh addons path and install AlareebICT | Advisory Discovery Sessions. Run upgrades with the normal Odoo.sh module workflow. Review the build log, access controls and appointment adapter on the exact Enterprise revision. The slot model is intentionally server-only.
+2. Create a dedicated 60-minute appointment type named Advisory Discovery Session. Set one shared team resource, capacity one, Asia/Riyadh, Sunday–Thursday 11:00–16:00, 60-minute steps, 24-hour minimum. No generated meeting link. Disable native CRM creation, attendee email, reminders, customer self-booking, extra automations and calendar sync for this type/organizer. The addon owns these messages and CRM creation. Use an internal organizer with access to this company. Add the intended internal staff as followers of that appointment type. Confirm the mail.followers records reference appointment.type. If this installation does not support type followers, stop and adapt _followers_for to its subscription model. An empty internal recipient list fails closed.
+3. Give authorized approvers the user group “AlareebICT / Manage discovery sessions”. Staff should have Asia/Riyadh selected for Odoo time display. Give CRM/calendar access separately where needed. Following the type alone does not grant approval. New requests subscribe current internal followers. Review subscriptions on existing records separately after staff changes.
+4. In developer mode → Technical → System Parameters, set alareeb.type_id to the numeric appointment type ID, alareeb.organizer_id to the internal organizer user ID, and alareeb.gateway_key to an independent high-entropy random secret of at least 32 characters. Use separate secrets for staging and production. Never store the key in frontend files, Git or support messages.
+5. Merge deploy/staging.conf.example into the existing HTTPS test host. Use deploy/private.inc.example outside the repo. Replace both host placeholders with the same Odoo.sh staging hostname and supply the matching secret on the server only. Validate with nginx -t before reload. For a static-only host, implement the same relay through a server function. Require same-origin POST and X-Booking-Client 11. Strip credentials and send the raw UTF-8 JSON body upstream as text/plain so Odoo's HTTP dispatcher handles it. Set Host and TLS SNI, verify upstream certificates and prevent upstream redirects. Enforce request limits and abuse protection at the edge. Never log contact payloads or secret headers. Test the real client IP behind any CDN.
+6. Enable the scheduled action on staging. Verify its next run is aligned to 06:00 UTC = 09:00 Riyadh and runs every five minutes. The first pass during 09:00–09:59 queues a single reminder if confirmed before 09:00. Late confirmation receives just the invitation. If the scheduler misses the entire window, no late reminder is sent. Monitor the scheduler, mail queue and failures. Configure support@alareebict.com as an authorized outbound sender and reply address. Use a staging mail catcher and test addresses only. Verify alias rewriting, attachments, RTL rendering and actual delivery timing. Queueing is not proof of inbox delivery.
+7. Serve public/ on https://test.alareebict.com/ only after the proxy responds. Invalidate cached assets together. Keep noindex and restrict access to internal reviewers. Complete VALIDATION.md before approval. No live hostname changes.
 
-For local review, if Python 3 is available, run from the package root:
+## Daily workflow
+Open Discovery Sessions → pending record → Manage session. Create a Teams meeting manually without sending a separate invitation to the customer. Paste the HTTPS meeting link, select Confirm & send invitation and apply. The customer receives localized email with an ICS attachment. The event lists the internal organizer only. Confirm that teams.microsoft.com, teams.cloud.microsoft or teams.live.com meeting URLs match the deployed tenant. Status changes do not edit the original Microsoft Teams meeting. Update it separately when needed.
 
-```bash
-python3 -m http.server 8080 --bind 127.0.0.1 --directory public
-```
+For rescheduling, agree a time with the customer first. Select Reschedule, enter the new time in the operator’s timezone and apply. This atomically replaces holds. A previously confirmed session gets a cancellation ICS and a revised pending notice. Add a fresh Teams link and confirm again. Decline pending requests or cancel confirmed requests. Mark an elapsed session complete. CRM opportunities stay open for sales follow-up. Review pending requests daily. No automatic expiry is configured.
 
-Open `http://127.0.0.1:8080/`. This is a local preview command, not a production hosting recommendation.
+## Behaviour
+- Routing is based on service ID, case pillar, platform or the contact selection. Generic pages start blank. The customer can change services. Five options include help setting priorities.
+- Sun–Thu at 11, 12, 13, 14 and 15 Riyadh. A single capacity pool reserves [start, start+2h) internally, with a 60-minute customer event. Unique database hours prevent simultaneous overlapping bookings. The server validates a rolling 24-hour minimum and a 365-day calendar window (policy.WINDOW, an implementation default). The browser may display different availability if its clock is incorrect. Server checks prevail.
+- GET /api/alareeb/v11/slots returns {limit,held:[{d,h}]}. d is the Gregorian Riyadh date expressed as days since 1970-01-01. h is a local integer hour. limit is exclusive. No personal information is returned.
+- POST /api/alareeb/v11/request accepts key (UUID), day, hour, lang, service, full, email, phone (international), company, role, notes. Same key and pending payload can retry without creating another lead. 201 pending, 409 conflict, 422 invalid, 503 configuration unavailable. The frontend requires HTTPS and crypto.randomUUID. No offline booking fallback.
+- The email-only flow is request, confirmation with Teams and ICS, morning reminder. Cancellation and time changes trigger separate transactional updates. Templates are in letters.py. No WhatsApp.
+- V12 includes BOC Group presentation, the V10 service content, V8 portfolio and identity plus booking changes. Review all URLs in ROUTES.csv.
 
-Publish the contents of `public/` to your staging document root. Do not deploy the handoff documentation. Keep all asset directories intact. Relative asset references also support a subdirectory, provided its URL ends with `/`.
+## Rollback
+Stop new requests at the gateway, retain a record of pending/confirmed sessions and reconcile outstanding customer mail. Restore the previous test web root and gateway config. Disable the booking scheduler while investigating. Preserve staging data. Do not uninstall the addon or restore over newer bookings without reconciling with the owner.
 
-`data.js` must load before `app.js`; both are deferred classic scripts. Do not change either to a module without adapting the shared lexical bindings. JavaScript is required to render the interface. There are no dynamic imports or `fetch` calls.
-
-## Editable files
-
-| File | Purpose |
-|---|---|
-| `public/index.html` | Document shell, initial metadata, staging indexing directive |
-| `public/assets/css/styles.css` | Exact V8 styles with original background images extracted to files |
-| `public/assets/js/data.js` | Reviewed Arabic/English copy, case studies, product data and local asset paths |
-| `public/assets/js/app.js` | Rendering, routing, interactions, contact and booking links |
-| `public/assets/images/` | 30 original images/logos; bytes preserved from V8 |
-| `ROUTES.csv` | 42 localized review routes |
-| `ASSET_MANIFEST.json` | Asset hashes and source HTML hash |
-| `TEAM_MESSAGE_EN.txt` | Ready-to-send English message to Rifat and Abdulmajeed covering the test URL, review, approval and later production move |
-
-### Content constants
-
-- `ASSETS`: asset references and service/case/platform identifiers.
-- `COPY`: primary bilingual page and service content.
-- `CASECOPY`: bilingual client case studies.
-- `UI`: bilingual interface text and accessible names.
-- `PRODUCTCOPY`: bilingual platform descriptions.
-- `FACEBOOK_URL`: user-confirmed Facebook destination.
-
-`BOOK`, `PHONE`, X and LinkedIn destinations are in `app.js`. Review changes to contact details with the project owner.
-
-## Current functionality and limits
-
-There are 21 views per language: six main pages, four service detail pages, nine client experiences and two platform detail pages. Routes use fragments such as `#/ar/`, `#/en/services` and `#/ar/contact`. No server rewrites are needed for these staging routes.
-
-The interface supports Arabic RTL, English LTR, language switching on the current view and a mobile menu. Language preference is stored in localStorage when allowed. The interest selector shows a related service; it does not submit a lead, pass interest to the booking site or create a booking. Its selection is kept in memory until a reload.
-
-Booking buttons open `https://www.alareebict.com/appointment/4`. Phone links use `tel:+966556546652`. There is no new booking backend, CRM connection, lead-submission form, CMS or admin panel in this package. No analytics tags are included. Existing platform and social destinations remain external links.
-
-Preserve the approved Arabic company name, “الأريب الدولية لتقنية المعلومات”, and exact English brand “AlareebICT”. The location is “الخبر، المنطقة الشرقية” / “Al Khobar, Eastern Province”. Preserve the four services, approved 2027 identity and original client logos, including both cooperative/OSOUL Poultry logos. Client naming uses “Scrub Valley”.
-
-## Staging configuration
-
-The staging HTML includes `noindex, nofollow`. The team should restrict the review environment through hosting access controls when review-only access is needed. A noindex directive controls search indexing; it does not prevent people with the URL from visiting. Never implement a real access password in client-side JavaScript.
-
-If a publicly accessible staging page relies on noindex, do not simultaneously block crawler access with a blanket robots.txt rule: the crawler must be able to read noindex. No blocking robots.txt file is included. See [1] and [2].
-
-## Review and approved production transition
-
-1. Review all routes in both languages, mobile and desktop layout, long headings, original logos, navigation, language switching, social links and booking destinations.
-2. Resolve feedback and identify the exact approved code revision.
-3. Assess the current official site's stack and existing services. No CMS/framework/hosting assumption has been made in this package.
-4. Preserve the current appointment endpoint `/appointment/4` or implement an approved replacement before switching the official website. A blanket replacement with static files could remove that existing service.
-5. Resolve existing absolute links to the official root, `/n-lryb` and `/njht-lryb`. Keep valid endpoints or update links/redirects deliberately.
-6. For the production marketing website, implement suitable real page URLs, language metadata and per-page SEO. The prototype's hash routing is useful for staging, but Google recommends History API routes rather than fragments for separate page content. See [3]. Missing views currently show an in-app error screen, not an HTTP 404 response; production routing should supply suitable statuses.
-7. Review the staging noindex meta tag and any server-side X-Robots-Tag rule; remove review-only indexing blocks from approved public production pages. Apply production access and indexing policy deliberately.
-8. Retain the previous production release for rollback. Release only after the owner's approval and verify key pages and the existing booking service on the official URL.
-
-## Provenance
-
-Prepared from the delivered V8 HTML on 2026-12-08. Extraction validation confirms unchanged application logic, bilingual data, original image bytes and CSS after reversing file references. JavaScript syntax checks passed. The staging metadata is the only intentional document-level behavior change. Source and image hashes are in `ASSET_MANIFEST.json`.
-
-## Primary references
-
-[1] https://developers.google.com/search/docs/crawling-indexing/block-indexing
-
-[2] https://developers.google.com/search/docs/crawling-indexing/control-what-you-share
-
-[3] https://developers.google.com/search/docs/crawling-indexing/javascript/javascript-seo-basics
+The mobile field opens a searchable country picker with 247 countries and territories. Saudi Arabia is initially selected. Test Saudi 05 and 5, UAE 050, and switching languages with a non-default selection. Shared country codes retain the selected territory in the form. CRM receives the international number. Validation checks format and length, not number ownership or reachability.

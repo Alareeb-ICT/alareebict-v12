@@ -1,0 +1,1 @@
+const SITE_CONFIG=Object.freeze({preview:false,api:'/api/alareeb/v11'});

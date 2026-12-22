@@ -182,9 +182,9 @@ const COPY = {
     },
     "hero": {
       "eyebrow": "شريكك في الاستشارات التقنية والتحول الرقمي",
-      "title": "قرارات تقنية مدروسة.<br>تبدأ من <span class=\"accent\">فهم أعمالك.<\/span>",
-      "desc": "نساعدك على تقييم جاهزية منشأتك الرقمية، وترتيب أولوياتها، وبناء خارطة طريق تربط التقنية بأهداف الأعمال. ونجمع الخبرة الاستشارية وتطوير البرمجيات لدعم خطواتك التالية.",
-      "primary": "احجز لقاءً استشاريًا",
+      "title": "قرارات تقنية مدروسة.<br>تبدأ من <span class=\"accent\">فهم أعمالك.</span>",
+      "desc": "نساعدك على تقييم جاهزية منشأتك الرقمية، وترتيب أولوياتها، وبناء خارطة طريق تربط التقنية بأهداف الأعمال. ونجمع الخبرة الاستشارية والابتكار وتطوير المشاريع التقنية لدعم خطواتك التالية.",
+      "primary": "احجز جلسة",
       "secondary": "استكشف خدماتنا",
       "proof": [
         "شركة سعودية",
@@ -196,7 +196,7 @@ const COPY = {
     "homeServices": {
       "eyebrow": "خدماتنا",
       "title": "استشارات توجّه القرار. وحلول تخدم الأعمال.",
-      "desc": "ثلاث خدمات استشارية لتوجيه قراراتك، وخدمة تطوير البرمجيات لتحويل متطلبات الأعمال إلى حلول عملية."
+      "desc": "ثلاث خدمات استشارية لتوجيه قراراتك، وخدمة الابتكار وتطوير المشاريع التقنية لتحويل الأفكار والفرص إلى مشاريع قابلة للتنفيذ والنمو."
     },
     "homeApproach": {
       "eyebrow": "منهجيتنا",
@@ -219,7 +219,7 @@ const COPY = {
     },
     "servicesPage": {
       "title": "خدمات تقنية تنطلق من أهداف أعمالك",
-      "desc": "من تقييم الجاهزية وتوجيه الاستثمار إلى استقرار الأنظمة وتطوير البرمجيات؛ نحدد معك مسار العمل المناسب لاحتياجات منشأتك."
+      "desc": "من تقييم الجاهزية وتوجيه الاستثمار إلى استقرار الأنظمة والابتكار وتطوير المشاريع التقنية؛ نحدد معك مسار العمل المناسب لاحتياجاتك."
     },
     "serviceCommon": {
       "scope": "نطاق الخدمة",
@@ -229,7 +229,7 @@ const COPY = {
       "startText": "نبدأ بلقاء لفهم أهدافك وتحدياتك، ثم نتفق على نطاق العمل والمخرجات والخطوات التالية.",
       "sidebarTitle": "لنبدأ من أولوياتك",
       "sidebarDesc": "شاركنا تحديات منشأتك لنحدد معك مسار العمل المناسب.",
-      "cta": "احجز لقاءً استشاريًا"
+      "cta": "احجز جلسة"
     },
     "steps": [
       [
@@ -275,24 +275,24 @@ const COPY = {
     },
     "about": {
       "title": "الأريب الدولية لتقنية المعلومات | شركاؤك في التحول الرقمي",
-      "desc": "خبرة سعودية تجمع فهم الأعمال بالاستشارات التقنية وتطوير البرمجيات.",
+      "desc": "خبرة سعودية تجمع فهم الأعمال بالاستشارات التقنية والابتكار وتطوير المشاريع التقنية.",
       "heading": "نفهم الأعمال.<br>ونوائم التقنية مع أهدافها.",
       "p1": "الأريب الدولية لتقنية المعلومات شركة استشارية وتقنية سعودية مقرها الخبر في المنطقة الشرقية. نعمل مع المنشآت لتقييم قدراتها الرقمية، وتحديد أولوياتها، ومواءمة الأنظمة والاستثمارات التقنية مع أهداف الأعمال.",
-      "p2": "تشمل خدماتنا استراتيجية التحول الرقمي والذكاء الاصطناعي، واستقرار الأنظمة المؤسسية، والقيادة التقنية التنفيذية وحوكمة التحول، إلى جانب تطوير البرمجيات. وتعكس منصتا SmartPoultry.AI وطويق.كوم خبرتنا العملية في تطوير حلول متخصصة."
+      "p2": "تشمل خدماتنا استراتيجية التحول الرقمي والذكاء الاصطناعي، واستقرار الأنظمة المؤسسية، والقيادة التقنية التنفيذية وحوكمة التحول، إلى جانب الابتكار وتطوير المشاريع التقنية من خلال AlareebICT Lab. وتعكس منصتا SmartPoultry.AI وطويق.كوم خبرتنا العملية في تطوير حلول متخصصة."
     },
     "contact": {
       "title": "لنناقش أولوياتك التقنية",
-      "desc": "سواء كنت تخطط للتحول، أو تراجع أنظمتك الحالية، أو تطور حلًا رقميًا؛ نبدأ بفهم ما تحتاجه أعمالك.",
+      "desc": "سواء كنت تخطط للتحول، أو تراجع أنظمتك الحالية، أو لديك فكرة أو مشروع تقني؛ نبدأ بفهم احتياجاتك وفرصك.",
       "question": "ما التحدي الذي ترغب في مناقشته؟",
       "help": "اختر مجال اهتمامك للتعرّف على الخدمة المناسبة لاحتياجك.",
       "label": "مجال الاهتمام",
       "placeholder": "اختر مجالًا",
       "other": "أحتاج إلى تحديد الأولويات",
-      "button": "احجز لقاءً استشاريًا",
-      "note": "يفتح رابط الحجز صفحة المواعيد في موقع الشركة.",
+      "button": "احجز جلسة",
+      "note": "يمكنك تعديل الخدمة في صفحة الحجز.",
       "channels": "تواصل مباشر",
       "phone": "الجوال",
-      "website": "الموقع الإلكتروني",
+      "email": "البريد الإلكتروني",
       "location": "مقرنا",
       "address": "الخبر، المنطقة الشرقية"
     },
@@ -341,41 +341,58 @@ const COPY = {
         "id": "governance",
         "name": "القيادة التقنية التنفيذية الاستشارية وحوكمة التحول",
         "en": "Fractional CIO & Transformation Governance",
-        "short": "دعم استشاري للقيادة التنفيذية يربط القرارات التقنية بالأولويات والمسؤوليات ومتابعة التقدم.",
-        "intro": "تحتاج قرارات التقنية إلى رؤية تجمع أهداف الأعمال والاستثمارات والمخاطر. نقدم دورًا استشاريًا للقيادة التقنية التنفيذية (Fractional CIO) لمساعدة القيادات على توجيه المبادرات، وتوضيح المسؤوليات، ومتابعة التحول.",
+        "short": "دعم استشاري للقيادة التنفيذية يربط القرارات التقنية بالأولويات والحوكمة، ويستفيد من شراكتنا في البنية المؤسسية (EA).",
+        "intro": "تحتاج قرارات التقنية إلى رؤية تجمع أهداف الأعمال والاستثمارات والمخاطر. نقدم دورًا استشاريًا للقيادة التقنية التنفيذية (Fractional CIO) لمساعدة القيادات على توجيه المبادرات، وتوضيح المسؤوليات، ومتابعة التحول. وتدعم شراكتنا مع BOC Group في البنية المؤسسية (EA) هذا النهج، بربط الخبرة الاستشارية بمنصات النمذجة المؤسسية المناسبة.",
         "scope": [
           "دعم القيادات التنفيذية في القرارات التقنية",
           "مواءمة التوجه التقني مع أهداف الأعمال",
           "مراجعة محفظة المبادرات وأولويات الاستثمار",
           "تقييم الخيارات التقنية والموردين",
-          "تطوير أطر الحوكمة والمسؤوليات ومتابعة التقدم"
+          "تطوير أطر الحوكمة والمسؤوليات ومتابعة التقدم",
+          "دعم مواءمة البنية المؤسسية (EA) مع أهداف التحول، والاستفادة من حلول BOC Group بحسب متطلبات المنشأة."
         ],
         "out": [
           "أولويات تقنية واضحة ومرتبطة بأهداف المنشأة",
           "أطر للحوكمة والمسؤوليات واتخاذ القرار",
-          "آلية لمتابعة المبادرات والمخاطر والتقدم"
+          "آلية لمتابعة المبادرات والمخاطر والتقدم",
+          "توصيات للبنية المؤسسية ومجالات الاستفادة من المنصات الداعمة للحوكمة والتحول وفق نطاق العمل."
         ],
-        "displayName": "القيادة التقنية التنفيذية الاستشارية وحوكمة التحول"
+        "displayName": "القيادة التقنية التنفيذية الاستشارية وحوكمة التحول",
+        "subtitle": "شريك البنية المؤسسية – BOC Group"
       },
       {
         "id": "development",
-        "name": "تطوير البرمجيات",
-        "en": "Software Development",
-        "short": "برمجيات ومنصات مخصصة تربط احتياجات الأعمال بتجربة استخدام واضحة.",
-        "intro": "نحوّل احتياجات الأعمال إلى متطلبات واضحة وحلول برمجية مخصصة. نجمع التحليل والتصميم والتطوير والتكامل والاختبار ضمن مسار عمل واحد. وتقدم منصتا SmartPoultry.AI وطويق.كوم نموذجين عمليين من خبرتنا.",
+        "name": "الابتكار وتطوير المشاريع التقنية",
+        "en": "Innovation & Tech Venture Development",
+        "short": "من احتضان الأفكار ودراسة الفرص إلى تطوير المنتجات التقنية وإطلاقها وتأهيلها للاستثمار.",
+        "intro": "من خلال AlareebICT Lab، نعمل مع المبتكرين وأصحاب الأفكار في مختلف مراحلها، ورواد الأعمال والقيادات التنفيذية والمؤسسات، لتحويل الفرص إلى مشاريع تقنية قابلة للتنفيذ والنمو والاستثمار. نجمع الابتكار وتطوير المنتجات الرقمية والبرمجيات مع دراسة الجدوى والجاهزية الاستثمارية، من الفكرة إلى الإطلاق.",
         "scope": [
-          "تحليل احتياجات الأعمال وتحديد متطلبات الحل",
-          "تصميم تجربة المستخدم والواجهات",
-          "تطوير التطبيقات والمنصات والبرمجيات المخصصة",
-          "التكامل مع الأنظمة والبيانات بحسب المتطلبات",
-          "الاختبار والتحسين وفق نطاق المشروع"
+          "احتضان الأفكار والابتكار المؤسسي (Startup Incubation & Corporate Innovation) والتحقق من الفرص واحتياجات السوق (Market Validation).",
+          "تطوير نماذج الأعمال (Business Model)، ودراسة الجدوى التقنية والتجارية والمالية، والنمذجة المالية (Financial Modeling) والعائد المتوقع على الاستثمار (ROI).",
+          "تصميم المنتجات الرقمية وتجربة المستخدم (UX/UI)، وإثبات المفهوم (PoC)، وتطوير المنتج الأولي القابل للاستخدام (MVP).",
+          "تطوير التطبيقات والمنصات والبرمجيات المخصصة، بما في ذلك حلول التقنية المالية (FinTech) وفق المتطلبات والضوابط ذات الصلة.",
+          "تقييم وتطوير حلول الذكاء الاصطناعي (AI)، بما فيها وكلاء الذكاء الاصطناعي (AI Agents)، والذكاء الاصطناعي الوكيلي (Agentic AI)، والأنظمة متعددة الوكلاء (MAS)، والنماذج اللغوية الكبيرة (LLMs) بحسب احتياج المشروع.",
+          "الأتمتة الذكية (Intelligent Automation)، وتكامل البيانات والأنظمة وواجهات البرمجة (APIs)، والاختبار والتحسين.",
+          "التخطيط للإطلاق في السوق (Go-to-Market)، وإعداد خارطة للنمو والجاهزية الاستثمارية (Investment Readiness)."
         ],
         "out": [
-          "حل برمجي مبني على متطلبات الأعمال",
-          "تجربة استخدام ملائمة للفئات المستهدفة",
-          "مخرجات ومراحل تطوير محددة ومتفق عليها"
+          "فرصة تقنية مدروسة ونموذج أعمال واضح، مع تقييم الجدوى وخارطة طريق للتنفيذ.",
+          "إثبات مفهوم (PoC) أو منتج أولي (MVP) أو منتج رقمي مطوّر وفق نطاق المشروع ومرحلته.",
+          "مخرجات تقنية وتجربة استخدام ومراحل تنفيذ محددة، مع تقييم مؤشرات النجاح وقابلية النمو.",
+          "الإطلاق والجاهزية الاستثمارية (Launch & Investment Readiness): تهيئة المشروع للإطلاق في السوق، ودعم الوصول إلى الفرص والمبادرات الاستثمارية والتمويلية المناسبة لتحويل الفكرة إلى مشروع قابل للنجاح والنمو والاستدامة."
         ],
-        "displayName": "تطوير البرمجيات"
+        "displayName": "الابتكار وتطوير المشاريع التقنية",
+        "subtitle": "من خلال AlareebICT Lab",
+        "scopeIntro": "نحدد نطاق العمل وفق مرحلة الفكرة أو المشروع، ونربط احتياجات السوق بالجدوى التجارية والتقنية والمالية.",
+        "startText": "شاركنا فكرتك، حتى لو كانت في بدايتها ولم تؤسس شركة بعد، أو تحديًا في مشروع قائم. نبدأ بلقاء لاستكشاف الفرصة، ثم نحدد معك نطاق الدراسة والتطوير ومراحل الإطلاق والجاهزية الاستثمارية بحسب الاحتياج.",
+        "sidebarTitle": "ابدأ بفكرتك أو مشروعك",
+        "sidebarDesc": "سواء كنت مبتكرًا في بداية الطريق، أو رائد أعمال، أو قائدًا تنفيذيًا، أو مستثمرًا يستكشف فرصة تقنية، نناقش معك الخطوة المناسبة.",
+        "heroCta": "ناقش فكرتك أو مشروعك",
+        "band": {
+          "title": "من الفكرة إلى مشروع تقني قابل للنمو.",
+          "desc": "لنستكشف فرصتك ونحدد معك مراحل التطوير والإطلاق والجاهزية الاستثمارية.",
+          "cta": "ناقش فكرتك معنا"
+        }
       }
     ]
   },
@@ -390,9 +407,9 @@ const COPY = {
     },
     "hero": {
       "eyebrow": "Technology consulting & digital transformation",
-      "title": "Sound technology decisions.<br>Grounded in <span class=\"accent\">your business.<\/span>",
-      "desc": "We help you assess your digital capabilities, set priorities and build a roadmap aligned with your business goals. Our consulting and software development expertise supports the next stage of your transformation.",
-      "primary": "Book a consultation",
+      "title": "Sound technology decisions.<br>Grounded in <span class=\"accent\">your business.</span>",
+      "desc": "We help you assess your digital capabilities, set priorities and build a roadmap aligned with your business goals. Our consulting, innovation and technology venture development expertise supports your next steps.",
+      "primary": "Book a Session",
       "secondary": "Explore our services",
       "proof": [
         "Saudi expertise",
@@ -404,7 +421,7 @@ const COPY = {
     "homeServices": {
       "eyebrow": "Our services",
       "title": "Advice that guides decisions. Solutions that serve your business.",
-      "desc": "Three consulting services to guide your technology decisions, complemented by software development that turns business needs into practical solutions."
+      "desc": "Three consulting services to guide technology decisions, complemented by innovation and tech venture development to turn ideas and opportunities into viable ventures."
     },
     "homeApproach": {
       "eyebrow": "Our approach",
@@ -427,7 +444,7 @@ const COPY = {
     },
     "servicesPage": {
       "title": "Technology services shaped by your business goals",
-      "desc": "From assessing readiness and guiding investment to stabilizing enterprise systems and developing software, we help you choose a path that fits your organization."
+      "desc": "From assessing readiness and guiding investment to stabilizing enterprise systems and developing technology ventures, we help you choose a path that fits your needs."
     },
     "serviceCommon": {
       "scope": "Scope of the service",
@@ -437,7 +454,7 @@ const COPY = {
       "startText": "We start with a discussion of your challenges and goals, then agree on the scope, deliverables and next steps.",
       "sidebarTitle": "Start with your priorities",
       "sidebarDesc": "Tell us about your current challenge so we can discuss the right approach.",
-      "cta": "Book a consultation"
+      "cta": "Book a Session"
     },
     "steps": [
       [
@@ -483,24 +500,24 @@ const COPY = {
     },
     "about": {
       "title": "AlareebICT | Your digital transformation partners",
-      "desc": "Saudi expertise in technology consulting and software development, grounded in an understanding of business.",
+      "desc": "Saudi expertise in technology consulting, innovation and tech venture development, grounded in an understanding of business.",
       "heading": "We understand your business.<br>We align technology with its goals.",
       "p1": "AlareebICT is a Saudi consulting and technology company based in Al Khobar, in the Eastern Province. We help organizations assess their digital capabilities, define priorities and align systems and technology investments with business goals.",
-      "p2": "Our services cover digital transformation and AI strategy, ERP and enterprise systems stabilization, fractional CIO advisory and transformation governance, and software development. SmartPoultry.AI and Tuwayq.com are examples of the specialized digital solutions we have developed."
+      "p2": "Our services cover digital transformation and AI strategy, ERP and enterprise systems stabilization, fractional CIO advisory and transformation governance, and innovation and tech venture development through AlareebICT Lab. SmartPoultry.AI and Tuwayq.com are examples of the specialized digital solutions we have developed."
     },
     "contact": {
       "title": "Let’s discuss your technology priorities",
-      "desc": "Whether you are planning a transformation, reviewing existing systems or developing a digital solution, we start by understanding your business needs.",
+      "desc": "Whether you are planning transformation, reviewing your systems or exploring a technology idea or venture, we start by understanding your needs and opportunities.",
       "question": "What challenge would you like to discuss?",
       "help": "Choose an area of interest to see the related service.",
       "label": "Area of interest",
       "placeholder": "Choose an area",
       "other": "I need help setting priorities",
-      "button": "Book a consultation with AlareebICT",
-      "note": "Appointments are booked through the official AlareebICT website.",
+      "button": "Book a Session",
+      "note": "You can change the service on the booking page.",
       "channels": "Get in touch",
       "phone": "Mobile",
-      "website": "Website",
+      "email": "Email",
       "location": "Based in",
       "address": "Al Khobar, Eastern Province"
     },
@@ -549,41 +566,58 @@ const COPY = {
         "id": "governance",
         "name": "Fractional CIO & Transformation Governance",
         "en": "Fractional CIO & Transformation Governance",
-        "short": "Executive advisory support that connects technology decisions with priorities, responsibilities and progress.",
-        "intro": "Technology decisions require a clear view of business goals, investment priorities and risks. Through fractional chief information officer (CIO) advisory support, we help leaders direct initiatives, clarify responsibilities and oversee transformation.",
+        "short": "Executive advisory support connecting technology decisions with priorities and governance, backed by our enterprise architecture (EA) partnership.",
+        "intro": "Technology decisions require a clear view of business goals, investment priorities and risks. Through fractional chief information officer (CIO) advisory support, we help leaders direct initiatives, clarify responsibilities and oversee transformation. Our enterprise architecture (EA) partnership with BOC Group complements this approach by connecting advisory expertise with relevant enterprise modeling platforms.",
         "scope": [
           "Support for executive technology decisions",
           "Alignment of technology strategy with business goals",
           "Review of the initiative portfolio and investment priorities",
           "Assessment of technology options and vendors",
-          "Governance structures, responsibilities and progress reviews"
+          "Governance structures, responsibilities and progress reviews",
+          "Aligning enterprise architecture (EA) with transformation goals and exploring relevant BOC Group solutions according to organizational requirements."
         ],
         "out": [
           "Technology priorities aligned with organizational goals",
           "Clear governance, accountability and decision-making structures",
-          "A process for tracking initiatives, risks and progress"
+          "A process for tracking initiatives, risks and progress",
+          "Enterprise architecture recommendations and opportunities to use platforms supporting governance and transformation, within the agreed scope."
         ],
-        "displayName": "Fractional CIO & Transformation Governance"
+        "displayName": "Fractional CIO & Transformation Governance",
+        "subtitle": "Enterprise Architecture Partner — BOC Group"
       },
       {
         "id": "development",
-        "name": "Software Development",
-        "en": "Software Development",
-        "short": "Custom software and platforms that connect business needs with a clear, practical user experience.",
-        "intro": "We translate business needs into clear requirements and custom software. Our work spans analysis, user experience design, development, integration and testing. SmartPoultry.AI and Tuwayq.com are practical examples of this experience.",
+        "name": "Innovation & Tech Venture Development",
+        "en": "Innovation & Tech Venture Development",
+        "short": "From idea incubation and opportunity assessment to technology product development, market launch and investment readiness.",
+        "intro": "Through AlareebICT Lab, we work with innovators and idea owners at every stage, entrepreneurs, executive leaders and organizations to turn opportunities into viable, scalable technology ventures. We combine innovation, digital product and software development with feasibility assessment and investment readiness, from concept to launch.",
         "scope": [
-          "Business analysis and definition of solution requirements",
-          "User experience and interface design",
-          "Development of custom applications, platforms and software",
-          "Systems and data integration based on project requirements",
-          "Testing and improvement within the agreed project scope"
+          "Startup incubation, corporate innovation, opportunity assessment and market validation.",
+          "Business model development, technical, commercial and financial feasibility, financial modeling and expected return on investment (ROI).",
+          "Digital product and user experience design (UX/UI), proof of concept (PoC) and minimum viable product (MVP) development.",
+          "Custom application, platform and software development, including FinTech solutions where appropriate to the requirements and applicable rules.",
+          "Assessment and development of AI solutions, including AI agents, agentic AI, multi-agent systems (MAS) and large language models (LLMs), as relevant to the venture.",
+          "Intelligent automation, data and systems integration, application programming interfaces (APIs), testing and refinement.",
+          "Go-to-market planning and a roadmap for growth and investment readiness."
         ],
         "out": [
-          "Software built around business requirements",
-          "A user experience suited to the intended audience",
-          "Clearly defined deliverables and development phases"
+          "An assessed technology opportunity, a clear business model, feasibility findings and an execution roadmap.",
+          "A proof of concept (PoC), minimum viable product (MVP) or developed digital product, depending on the agreed scope and venture stage.",
+          "Defined technical deliverables, user experience and delivery milestones, with success indicators and scalability considerations.",
+          "Launch & Investment Readiness: prepare the venture for market launch and support access to relevant investment and funding initiatives, helping turn the opportunity into a viable, sustainable and scalable venture."
         ],
-        "displayName": "Software Development"
+        "displayName": "Innovation & Tech Venture Development",
+        "subtitle": "by AlareebICT Lab",
+        "scopeIntro": "We define the engagement around the stage of your idea or venture, connecting market needs with commercial, technical and financial feasibility.",
+        "startText": "Share your idea, even if you are at the earliest stage and have not formed a company, or tell us about a challenge in an existing venture. We begin by exploring the opportunity and agree on the assessment, development, launch and investment-readiness milestones relevant to your needs.",
+        "sidebarTitle": "Start with your idea or venture",
+        "sidebarDesc": "Whether you are an early-stage innovator, entrepreneur, executive or investor exploring a technology opportunity, we can discuss the right next step.",
+        "heroCta": "Discuss your idea or venture",
+        "band": {
+          "title": "From an idea to a scalable technology venture.",
+          "desc": "Explore your opportunity and define the right development, launch and investment-readiness milestones.",
+          "cta": "Discuss your idea with AlareebICT"
+        }
       }
     ]
   }
@@ -902,20 +936,20 @@ const UI = {
     "navigation": "التنقل الرئيسي",
     "menu": "فتح القائمة",
     "closeMenu": "إغلاق القائمة",
-    "bookShort": "احجز لقاءً",
+    "bookShort": "احجز جلسة",
     "footerLine": "نفهم الأعمال. نوائم التقنية. نمكّن التحول.",
-    "footerDesc": "شريك سعودي للاستشارات التقنية والتحول الرقمي وتطوير البرمجيات.",
+    "footerDesc": "شريك سعودي للاستشارات التقنية والتحول الرقمي والابتكار وتطوير المشاريع التقنية.",
     "explore": "تعرّف علينا",
     "call": "الجوال: +966556546652",
     "contactLink": "لنناقش أولويات أعمالك",
     "tagline": "شركاؤك في التحول الرقمي",
     "consultingKind": "استشارات تقنية",
-    "developmentKind": "حلول برمجية",
+    "developmentKind": "الابتكار والمنتجات التقنية",
     "serviceDetails": "تعرّف على الخدمة",
     "viewExperience": "تعرّف على نطاق المشروع",
     "developedBy": "من تطويرنا",
     "discoverPlatform": "تعرّف على المنصة",
-    "developmentService": "خدمة تطوير البرمجيات",
+    "developmentService": "استكشف خدمة الابتكار وتطوير المشاريع التقنية",
     "breadcrumb": "مسار التنقل",
     "serviceHeroCta": "ناقش احتياجات منشأتك",
     "heroAlt": "مشهد توضيحي لبيئة سعودية حديثة يجمع العمارة والتقنية بألوان هوية الأريب الدولية لتقنية المعلومات",
@@ -928,23 +962,23 @@ const UI = {
       "strategy": "الاستراتيجية وخارطة الطريق",
       "enterprise": "الأنظمة المؤسسية",
       "governance": "القيادة التقنية والحوكمة",
-      "development": "تطوير البرمجيات"
+      "development": "الابتكار وتطوير المشاريع التقنية"
     },
     "serviceCtas": {
       "strategy": "ناقش خارطة طريقك",
       "enterprise": "ناقش تحديات أنظمتك",
       "governance": "ناقش أولويات التحول",
-      "development": "ناقش مشروعك البرمجي"
+      "development": "ناقش فكرتك أو مشروعك"
     },
     "otherServices": "خدمات أخرى",
-    "developmentNote": "نحدد نطاق التطوير ومراحله بعد دراسة متطلبات المشروع.",
+    "developmentNote": "يتحدد نطاق العمل وفق دراسة الفرصة والاتفاق على مراحل المشروع. الجاهزية الاستثمارية لا تعني ضمان التمويل.",
     "advisoryNote": "نقيّم الخيارات وفق احتياجات الأعمال، دون افتراض منتج أو مورد محدد.",
     "platformsHeading": "منصات طوّرناها",
     "experienceTitle": "خبرات متنوعة. وفهم أعمق للأعمال.",
-    "experienceDesc": "من الاستراتيجية والأنظمة المؤسسية إلى الحوكمة وتطوير البرمجيات، نستعرض نماذج من أعمالنا ونطاق ما قدمناه لقطاعات مختلفة.",
+    "experienceDesc": "من الاستراتيجية والأنظمة المؤسسية إلى الحوكمة والابتكار وتطوير المشاريع التقنية، نستعرض نماذج من أعمالنا ونطاق ما قدمناه لقطاعات مختلفة.",
     "projectsHeading": "خبراتنا الاستشارية والتقنية",
-    "moreExperience": "للمزيد من التفاصيل المنشورة،",
-    "officialExperience": "زيارة صفحة خبراتنا في الموقع الرسمي",
+
+
     "experienceOverview": "عن المشروع",
     "projectScope": "نطاق العمل",
     "relatedService": "الخدمة ذات الصلة",
@@ -952,7 +986,7 @@ const UI = {
       "strategy": "نربط فهم السوق والعمليات والجاهزية بتحديد المبادرات وخارطة العمل.",
       "enterprise": "نحوّل متطلبات الأعمال إلى أسس واضحة لتقييم الأنظمة والخيارات المتاحة.",
       "governance": "نربط التقييم والتحليل بتوضيح الأولويات والمسؤوليات وتوجيه القرارات.",
-      "development": "نربط فهم احتياجات القطاع بتصميم الحلول الرقمية وتطويرها."
+      "development": "نربط فهم احتياجات القطاع بتقييم الفرص وتصميم المنتجات الرقمية وتطويرها."
     },
     "exploreService": "استكشف الخدمة المرتبطة",
     "sector": "القطاع والمجال",
@@ -965,12 +999,12 @@ const UI = {
     "productSidebar": "شاركنا احتياج أعمالك للحل الرقمي، لنحدد متطلباته وخطوات تطويره.",
     "discussProject": "ناقش مشروعك",
     "developmentBand": {
-      "title": "حل رقمي يبدأ من احتياجات أعمالك.",
-      "desc": "لنحوّل فكرتك إلى متطلبات واضحة ومراحل تطوير محددة.",
+      "title": "من الفكرة إلى مشروع تقني قابل للنمو.",
+      "desc": "لنستكشف فرصتك ونحدد معك مراحل التطوير والإطلاق والجاهزية الاستثمارية.",
       "cta": "ناقش فكرتك معنا"
     },
     "whoWeAre": "من نحن",
-    "officialAbout": "عن الشركة في الموقع الرسمي",
+
     "recommendationOther": "نبدأ بلقاء لفهم واقع المنشأة وتحدياتها، ثم نحدد معك أولويات التقييم والعمل.",
     "notFoundTitle": "هذه الصفحة غير متاحة",
     "notFoundDesc": "يمكنك العودة إلى الرئيسية أو استكشاف خدماتنا من القائمة.",
@@ -984,20 +1018,20 @@ const UI = {
     "navigation": "Main navigation",
     "menu": "Open menu",
     "closeMenu": "Close menu",
-    "bookShort": "Book a consultation",
+    "bookShort": "Book a Session",
     "footerLine": "We understand your business, align technology and enable transformation.",
-    "footerDesc": "A Saudi partner for technology consulting, digital transformation and software development.",
+    "footerDesc": "A Saudi partner for technology consulting, digital transformation, innovation and tech venture development.",
     "explore": "Explore AlareebICT",
     "call": "Call AlareebICT on +966556546652",
     "contactLink": "Let’s discuss your business priorities",
     "tagline": "Your digital transformation partners",
     "consultingKind": "Technology advisory",
-    "developmentKind": "Software solutions",
+    "developmentKind": "Innovation & digital products",
     "serviceDetails": "Explore the service",
     "viewExperience": "View the project scope",
     "developedBy": "Developed by AlareebICT",
     "discoverPlatform": "Explore the platform",
-    "developmentService": "Software development service",
+    "developmentService": "Explore Innovation & Tech Venture Development",
     "breadcrumb": "Breadcrumb",
     "serviceHeroCta": "Discuss your organization’s needs",
     "heroAlt": "A conceptual illustration of a modern Saudi business environment, combining architecture and technology in the AlareebICT visual identity",
@@ -1010,23 +1044,23 @@ const UI = {
       "strategy": "Strategy & roadmap",
       "enterprise": "Enterprise systems",
       "governance": "Technology leadership & governance",
-      "development": "Software development"
+      "development": "Innovation & Tech Venture Development"
     },
     "serviceCtas": {
       "strategy": "Discuss your roadmap",
       "enterprise": "Discuss your system challenges",
       "governance": "Discuss your transformation priorities",
-      "development": "Discuss your software project"
+      "development": "Discuss your idea or venture"
     },
     "otherServices": "Other AlareebICT services",
-    "developmentNote": "Development scope and phases are defined after reviewing your project requirements.",
+    "developmentNote": "The scope follows an opportunity assessment and agreed milestones. Investment readiness does not guarantee funding.",
     "advisoryNote": "We assess options against business needs, without starting from a preferred product or vendor.",
     "platformsHeading": "Platforms built by AlareebICT",
     "experienceTitle": "Diverse experience. A deeper understanding of business.",
-    "experienceDesc": "Explore selected projects and the scope of our work across strategy, enterprise systems, governance and software development.",
+    "experienceDesc": "Explore selected projects across strategy, enterprise systems, governance, innovation and tech venture development.",
     "projectsHeading": "Our advisory and technology experience",
-    "moreExperience": "For more information,",
-    "officialExperience": "view projects on the AlareebICT website",
+
+
     "experienceOverview": "About the project",
     "projectScope": "Scope of work",
     "relatedService": "Related service",
@@ -1034,7 +1068,7 @@ const UI = {
       "strategy": "We use an understanding of the market, operations and digital readiness to define initiatives and a roadmap.",
       "enterprise": "We translate business requirements into a clear basis for evaluating enterprise systems and available options.",
       "governance": "We use assessment and analysis to clarify priorities, responsibilities and technology decisions.",
-      "development": "We apply sector knowledge to the design and development of digital solutions."
+      "development": "We apply sector knowledge to opportunity assessment, digital product design and development."
     },
     "exploreService": "Explore the related service",
     "sector": "Sector & focus",
@@ -1047,12 +1081,12 @@ const UI = {
     "productSidebar": "Tell us about the solution your business needs so we can define its requirements and development stages.",
     "discussProject": "Discuss your project",
     "developmentBand": {
-      "title": "Digital solutions start with business needs.",
-      "desc": "Let’s turn your idea into clear requirements and defined development stages.",
+      "title": "From an idea to a scalable technology venture.",
+      "desc": "Explore your opportunity and define the right development, launch and investment-readiness milestones.",
       "cta": "Discuss your idea with AlareebICT"
     },
     "whoWeAre": "Who we are",
-    "officialAbout": "About AlareebICT on the official website",
+
     "recommendationOther": "We start with a discussion of your organization and its challenges, then work with you to prioritize assessment and next steps.",
     "notFoundTitle": "This page is unavailable",
     "notFoundDesc": "Return to the home page or explore AlareebICT’s services from the menu.",

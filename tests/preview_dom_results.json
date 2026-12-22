@@ -1,0 +1,430 @@
+{
+  "release": "V12",
+  "environment": "Headless Chromium-based Qt WebEngine DOM; no visual rendering assertion",
+  "interaction": {
+    "done": true,
+    "results": [
+      [
+        "start EN/route",
+        true
+      ],
+      [
+        "validation native disabled",
+        true
+      ],
+      [
+        "EN service error",
+        true
+      ],
+      [
+        "EN time error",
+        true
+      ],
+      [
+        "language ar",
+        true
+      ],
+      [
+        "Arabic errors retranslate",
+        true
+      ],
+      [
+        "service selected",
+        true
+      ],
+      [
+        "step 2",
+        true
+      ],
+      [
+        "AR required field warnings",
+        true
+      ],
+      [
+        "language en",
+        true
+      ],
+      [
+        "EN all errors",
+        true
+      ],
+      [
+        "opens dialog",
+        true
+      ],
+      [
+        "search label EN",
+        true
+      ],
+      [
+        "all 247 options",
+        true
+      ],
+      [
+        "X closes dialog",
+        true
+      ],
+      [
+        "code search",
+        true
+      ],
+      [
+        "click nested code closes and updates",
+        true
+      ],
+      [
+        "form values retained",
+        true
+      ],
+      [
+        "language ar",
+        true
+      ],
+      [
+        "selected country translated and saved",
+        true
+      ],
+      [
+        "Arabic search",
+        true
+      ],
+      [
+        "country name click",
+        true
+      ],
+      [
+        "enter selects and closes",
+        true
+      ],
+      [
+        "escape closes",
+        true
+      ],
+      [
+        "EN name works in AR",
+        true
+      ],
+      [
+        "AR invalid mobile",
+        true
+      ],
+      [
+        "language en",
+        true
+      ],
+      [
+        "EN invalid mobile",
+        true
+      ],
+      [
+        "05 and 5 same value",
+        true
+      ],
+      [
+        "submission preview",
+        true
+      ],
+      [
+        "language ar",
+        true
+      ],
+      [
+        "receipt translated",
+        true
+      ],
+      [
+        "cancel preview works",
+        true
+      ],
+      [
+        "month title Arabic",
+        true
+      ],
+      [
+        "viewport 0 x 0",
+        true
+      ],
+      [
+        "nav opens",
+        true
+      ],
+      [
+        "nav X closes",
+        true
+      ],
+      [
+        "all English routes 21",
+        true
+      ],
+      [
+        "Arabic service and partner headings localized",
+        true
+      ]
+    ]
+  },
+  "routes": {
+    "done": true,
+    "results": [
+      [
+        "footer email ar/",
+        true
+      ],
+      [
+        "footer email ar/services",
+        true
+      ],
+      [
+        "footer email ar/success",
+        true
+      ],
+      [
+        "footer email ar/approach",
+        true
+      ],
+      [
+        "footer email ar/about",
+        true
+      ],
+      [
+        "about experiences ar",
+        true
+      ],
+      [
+        "footer email ar/contact",
+        true
+      ],
+      [
+        "contact email ar",
+        true
+      ],
+      [
+        "footer email ar/services/strategy",
+        true
+      ],
+      [
+        "footer email ar/services/enterprise",
+        true
+      ],
+      [
+        "footer email ar/services/governance",
+        true
+      ],
+      [
+        "footer email ar/services/development",
+        true
+      ],
+      [
+        "footer email ar/success/taajeer-finance",
+        true
+      ],
+      [
+        "footer email ar/success/scrubs-valley",
+        true
+      ],
+      [
+        "footer email ar/success/saico",
+        true
+      ],
+      [
+        "footer email ar/success/taajeer-auto-ops",
+        true
+      ],
+      [
+        "footer email ar/success/taajeer-auto-cx",
+        true
+      ],
+      [
+        "footer email ar/success/romansiah",
+        true
+      ],
+      [
+        "footer email ar/success/aloula-poultry",
+        true
+      ],
+      [
+        "footer email ar/success/asool-poultry",
+        true
+      ],
+      [
+        "footer email ar/success/boursat-riyadh",
+        true
+      ],
+      [
+        "footer email ar/success/smartpoultry",
+        true
+      ],
+      [
+        "footer email ar/success/tuwayq",
+        true
+      ],
+      [
+        "footer email ar/booking",
+        true
+      ],
+      [
+        "footer email ar/booking/strategy",
+        true
+      ],
+      [
+        "footer email ar/booking/enterprise",
+        true
+      ],
+      [
+        "footer email ar/booking/governance",
+        true
+      ],
+      [
+        "footer email ar/booking/development",
+        true
+      ],
+      [
+        "footer email ar/booking/other",
+        true
+      ],
+      [
+        "about CTA click ar",
+        true
+      ],
+      [
+        "service booking click ar",
+        true
+      ],
+      [
+        "contact booking click ar",
+        true
+      ],
+      [
+        "footer email en/",
+        true
+      ],
+      [
+        "footer email en/services",
+        true
+      ],
+      [
+        "footer email en/success",
+        true
+      ],
+      [
+        "footer email en/approach",
+        true
+      ],
+      [
+        "footer email en/about",
+        true
+      ],
+      [
+        "about experiences en",
+        true
+      ],
+      [
+        "footer email en/contact",
+        true
+      ],
+      [
+        "contact email en",
+        true
+      ],
+      [
+        "footer email en/services/strategy",
+        true
+      ],
+      [
+        "footer email en/services/enterprise",
+        true
+      ],
+      [
+        "footer email en/services/governance",
+        true
+      ],
+      [
+        "footer email en/services/development",
+        true
+      ],
+      [
+        "footer email en/success/taajeer-finance",
+        true
+      ],
+      [
+        "footer email en/success/scrubs-valley",
+        true
+      ],
+      [
+        "footer email en/success/saico",
+        true
+      ],
+      [
+        "footer email en/success/taajeer-auto-ops",
+        true
+      ],
+      [
+        "footer email en/success/taajeer-auto-cx",
+        true
+      ],
+      [
+        "footer email en/success/romansiah",
+        true
+      ],
+      [
+        "footer email en/success/aloula-poultry",
+        true
+      ],
+      [
+        "footer email en/success/asool-poultry",
+        true
+      ],
+      [
+        "footer email en/success/boursat-riyadh",
+        true
+      ],
+      [
+        "footer email en/success/smartpoultry",
+        true
+      ],
+      [
+        "footer email en/success/tuwayq",
+        true
+      ],
+      [
+        "footer email en/booking",
+        true
+      ],
+      [
+        "footer email en/booking/strategy",
+        true
+      ],
+      [
+        "footer email en/booking/enterprise",
+        true
+      ],
+      [
+        "footer email en/booking/governance",
+        true
+      ],
+      [
+        "footer email en/booking/development",
+        true
+      ],
+      [
+        "footer email en/booking/other",
+        true
+      ],
+      [
+        "about CTA click en",
+        true
+      ],
+      [
+        "service booking click en",
+        true
+      ],
+      [
+        "contact booking click en",
+        true
+      ],
+      [
+        "routes 54 / anchors 1487 / booking 190 / external hosts www.facebook.com, x.com, www.linkedin.com, www.boc-group.com, smartpoultry.ai, tuwayq.com",
+        true
+      ]
+    ]
+  }
+}
